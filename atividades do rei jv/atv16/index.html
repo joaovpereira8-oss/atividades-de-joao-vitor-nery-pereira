@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Sistema Completo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <h3>Menu</h3>
+    <button onclick="mostrar('calc')">Calculadora</button>
+    <button onclick="mostrar('par')">Par ou Ímpar</button>
+    <button onclick="mostrar('moeda')">Conversor</button>
+    <button onclick="mostrar('senha')">Senha</button>
+    <button onclick="mostrar('texto')">Texto</button>
+    <button onclick="mostrar('contador')">Contador</button>
+    <button onclick="mostrar('jogo')">Jogo</button>
+    <button onclick="mostrar('cadastro')">Cadastro</button>
+    <button onclick="mostrar('desconto')">Desconto</button>
+    <button onclick="mostrar('cronometro')">Cronômetro</button>
+</div>
+
+<div class="content">
+
+<!-- CALCULADORA -->
+<div id="calc" class="secao">
+    <h2>Calculadora</h2>
+    <input id="n1"><input id="n2">
+    <button onclick="calc('+')">+</button>
+    <button onclick="calc('-')">-</button>
+    <button onclick="calc('*')">*</button>
+    <button onclick="calc('/')">/</button>
+    <p id="rCalc"></p>
+</div>
+
+<!-- PAR OU IMPAR -->
+<div id="par" class="secao">
+    <h2>Par ou Ímpar</h2>
+    <input id="numPar">
+    <button onclick="verPar()">Verificar</button>
+    <p id="rPar"></p>
+</div>
+
+<!-- MOEDA -->
+<div id="moeda" class="secao">
+    <h2>Conversor</h2>
+    <input id="real" placeholder="R$">
+    <input id="cot" placeholder="Cotação">
+    <button onclick="conv()">Converter</button>
+    <p id="rConv"></p>
+</div>
+
+<!-- SENHA -->
+<div id="senha" class="secao">
+    <h2>Senha</h2>
+    <input id="senhaTxt">
+    <button onclick="verSenha()">Verificar</button>
+    <p id="rSenha"></p>
+</div>
+
+<!-- TEXTO -->
+<div id="texto" class="secao">
+    <h2>Texto</h2>
+    <textarea id="txt"></textarea>
+    <button onclick="analisar()">Analisar</button>
+    <p id="rTxt"></p>
+</div>
+
+<!-- CONTADOR -->
+<div id="contador" class="secao">
+    <h2>Contador</h2>
+    <input id="contNum">
+    <button onclick="iniciarCont()">Iniciar</button>
+    <p id="rCont"></p>
+</div>
+
+<!-- JOGO -->
+<div id="jogo" class="secao">
+    <h2>Adivinhe</h2>
+    <input id="palpite">
+    <button onclick="jogar()">Tentar</button>
+    <p id="rJogo"></p>
+</div>
+
+<!-- CADASTRO -->
+<div id="cadastro" class="secao">
+    <h2>Cadastro</h2>
+    <input id="nome"><input id="idade"><input id="email">
+    <button onclick="cad()">Cadastrar</button>
+    <p id="rCad"></p>
+</div>
+
+<!-- DESCONTO -->
+<div id="desconto" class="secao">
+    <h2>Desconto</h2>
+    <input id="valor">
+    <button onclick="desc()">Calcular</button>
+    <p id="rDesc"></p>
+</div>
+
+<!-- CRONÔMETRO -->
+<div id="cronometro" class="secao">
+    <h2>Cronômetro</h2>
+    <p id="tempo">00:00:00</p>
+    <button onclick="start()">Start</button>
+    <button onclick="stop()">Stop</button>
+    <button onclick="reset()">Reset</button>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

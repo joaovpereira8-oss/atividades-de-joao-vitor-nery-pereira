@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora Tabuada</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Operações</h1>
+
+        <input type="number" id="numero" placeholder="Digite um número">
+
+        <select id="operacao">
+            <option value="multiplicacao">Multiplicação</option>
+            <option value="soma">Soma</option>
+            <option value="subtracao">Subtração</option>
+            <option value="divisao">Divisão</option>
+        </select>
+
+        <br><br>
+
+        <button onclick="calcular()">Send</button>
+
+        <div id="resultado"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
